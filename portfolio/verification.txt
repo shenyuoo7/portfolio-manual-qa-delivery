@@ -1,0 +1,31 @@
+$ python portfolio/manual_acceptance.py
+[
+  {
+    "case_id": "old",
+    "passed": false,
+    "out_of_scope": [
+      "old"
+    ],
+    "unknown": []
+  },
+  {
+    "case_id": "new",
+    "passed": true,
+    "out_of_scope": [],
+    "unknown": []
+  },
+  {
+    "case_id": "other",
+    "passed": false,
+    "out_of_scope": [
+      "other"
+    ],
+    "unknown": []
+  },
+  {
+    "case_id": "no-answer",
+    "passed": true,
+    "out_of_scope": [],
+    "unknown": []
+  }
+]
