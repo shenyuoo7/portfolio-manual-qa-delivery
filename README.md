@@ -16,8 +16,4 @@ python portfolio/manual_acceptance.py
 
 - [查看核心源码 · manual_acceptance.py](portfolio/manual_acceptance.py)
 - [RAGFlow 业务实现](internal/agent/retrievalbridge/enhancer.go)
-- [接口、输入格式与示例](portfolio/README.md)
-
-## 开源组件与许可
-
-RAGFlow 提供文档检索与问答服务。 [RAGFlow 固定版本](https://github.com/infiniflow/ragflow/tree/45ee88e5b56f4bba627b5d65467b9d05581b869f) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](portfolio/README.md) · [RAGFlow 工程文档](README.upstream.md)
